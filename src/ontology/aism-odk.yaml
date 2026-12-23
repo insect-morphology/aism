@@ -1,7 +1,7 @@
 id: aism
 title: "Ontology for the Anatomy of the Insect SkeletoMuscular system"
-github_org: obophenotype
-repo: https://github.com/insect-morphology/aism
+github_org: insect-morphology
+repo: aism
 report_fail_on: none
 namespaces:
   - http://purl.obolibrary.org/obo/AISM_
@@ -22,12 +22,14 @@ import_group:
     - id: uberon
       is_large: TRUE
     - id: pato
-      use_base: true
+      use_variant: base
     - id: bspo
     - id: pr
       use_gzipped: TRUE
       is_large: TRUE
     - id: cl
-      use_base: true
+      use_variant: base
     - id: iao
 robot_java_args: '-Xmx5G'
+documentation:
+  documentation_system: mkdocs
